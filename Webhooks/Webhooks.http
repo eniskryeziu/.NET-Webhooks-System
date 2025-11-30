@@ -1,0 +1,16 @@
+@Webhooks_HostAddress = http://localhost:5080
+
+POST {{Webhooks_HostAddress}}/orders
+Content-Type: application/json
+{
+    "customerName": "string",
+    "amount": 250
+}
+
+
+POST {{Webhooks_HostAddress}}/webhooks/subscriptions
+Content-Type: application/json
+{
+    "eventType": "order.created",
+    "webhookUrl": "https://webhook-test.com/"
+}

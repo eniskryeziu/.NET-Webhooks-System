@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Webhooks.AppHost/Webhooks.AppHost.csproj" Id="e2ff9c43-1f8b-4b1b-94bc-2637d402340e" />
+  <Project Path="Webhooks.ServiceDefaults/Webhooks.ServiceDefaults.csproj" />
+  <Project Path="Webhooks/Webhooks.csproj" />
+</Solution>
